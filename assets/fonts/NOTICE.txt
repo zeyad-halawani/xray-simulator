@@ -1,0 +1,8 @@
+Bundled fonts, all SIL Open Font License 1.1 (commercial use allowed; keep this notice).
+The licence text is in OFL.txt.
+
+- Lexend (Thomas Jockin / The Lexend Project Authors, 2018). Reserved Font Name “RevReading Lexend”.
+- DM Sans (Colophon Foundry; distributed via Google Fonts). SIL OFL 1.1.
+- Noto Sans Arabic (Google). SIL OFL 1.1.
+
+These files are subsets (Latin for Lexend and DM Sans, Arabic for Noto Sans Arabic) so the offline folder stays small. Glyphs that are missing fall through to the next family, then to the phone’s system font.

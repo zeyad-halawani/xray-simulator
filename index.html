@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>X-ray Reading Simulator · Chest and MSK</title>
+<meta name="description" content="Offline educational chest and musculoskeletal X-ray simulator for primary care. Not for clinical use.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/sim.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <b data-i="brand">X-ray Reading Simulator</b>
+      <small data-i="brandSub">Chest and MSK · primary care · v2</small>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Modes">
+    <button class="tab on" data-mode="home" data-i="tabHome">Home</button>
+    <button class="tab" data-mode="learn" data-i="tabLearn">Learn</button>
+    <button class="tab" data-mode="quiz" data-i="tabQuiz">Quiz</button>
+    <button class="tab" data-mode="exam" data-i="tabExam">Exam</button>
+    <button class="tab" data-mode="review" data-i="tabReview">Review</button>
+    <button class="tab" data-mode="clinic" data-i="tabClinic">Clinic</button>
+    <button class="tab" data-mode="credits" data-i="tabCredits">Credits</button>
+  </nav>
+  <div class="tools">
+    <button class="tbtn" id="btnLang" type="button" title="العربية">ع</button>
+    <button class="tbtn" id="btnGloss" type="button" data-i="glossary">Glossary</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="disc"><b data-i="discB">Educational simulation — not for clinical use.</b> <span data-i="disc">Do not diagnose a real patient from this app. Images are redistributable open licences (see Credits). Progress stays in this browser.</span></footer>
+
+<div class="modal" id="splash">
+  <div class="mbox">
+    <span class="badge" data-i="eduOnly">Educational · not for clinical use</span>
+    <h1 data-i="splashH">Read the film the way you would in clinic</h1>
+    <p class="lead" data-i="splashLead">Chest and musculoskeletal cases for family medicine. A real, openly licensed radiograph, a systematic pass, then a tap on the finding.</p>
+    <ul class="dl">
+      <li data-i="splash1">Learn: a guided pass (film quality, then chest ABCDE or MSK ABCS).</li>
+      <li data-i="splash2">Unseen quiz, a timed exam, and review of what you missed.</li>
+      <li data-i="splash3">Pinch to zoom, brightness and contrast, invert. Works with no network.</li>
+    </ul>
+    <p class="muted" data-i="splashNote">Vignettes are fictional. The radiographs are real people from other encounters. Nothing leaves this device.</p>
+    <div class="mrow">
+      <button class="ab big" id="splashGo" type="button" data-i="start">Start</button>
+      <button class="ab ghost" id="splashLang" type="button">العربية</button>
+    </div>
+  </div>
+</div>
+<div class="modal" id="glossary" hidden>
+  <div class="mbox">
+    <h2 data-i="glossary">Glossary</h2>
+    <p class="muted" data-i="langNote">Arabic interface. Clinical text stays in English.</p>
+    <dl class="gloss" id="glossList"></dl>
+    <div class="mrow"><button class="ab" type="button" data-close data-i="close">Close</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/i18n.js"></script>
+<script src="assets/cases.js"></script>
+<script src="assets/teach.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
